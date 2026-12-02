@@ -120,6 +120,7 @@ USAGE...        Motor record driver level support for OMS model MAXv.
 #include "drvMAXv.h"
 
 #include "epicsExport.h"
+#include <epicsStdio.h>
 
 #define MUTEX(card) ((struct MAXvController *)(motor_state[card]->DevicePrivate))->message_mutex
 
