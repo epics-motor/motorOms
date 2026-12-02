@@ -142,6 +142,7 @@ USAGE...	Motor record driver level support for OMS model VME58.
 
 #include	"epicsExport.h"
 #include    "iocsh.h"
+#include <epicsStdio.h>
 
 #define PRIVATE_FUNCTIONS 1	/* normal:1, debug:0 */
 

@@ -116,6 +116,7 @@ USAGE...        Driver level support for OMS models VME8, VME44, VS4 and VX2.
 #include        "motor.h"
 #include        "drvOms.h"
 #include        "epicsExport.h"
+#include <epicsStdio.h>
 
 /* Define for return test on devNoResponseProbe() */
 #define PROBE_SUCCESS(STATUS) ((STATUS)==S_dev_addressOverlap)
